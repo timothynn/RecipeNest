@@ -24,8 +24,6 @@
             nodejs_20
             # Use pnpm or npm; project scripts use npm by default
             pnpm
-            # Tauri CLI
-            tauri-cli
             # Linux runtime deps for Tauri (webkitgtk)
             webkitgtk_4_1
             gtk3
